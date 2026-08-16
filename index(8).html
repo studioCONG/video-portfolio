@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative Video Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a href="#top" class="logo" data-edit="siteTitle">YOUR NAME</a>
+  <nav>
+    <a href="#longform">LONGFORM</a>
+    <a href="#shorts">SHORTS</a>
+    <a href="#scenes">SCENES</a>
+    <a href="#reviews">REVIEWS</a>
+    <a href="admin.html">ADMIN</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-image" id="heroImage"></div>
+    <div class="hero-copy">
+      <p class="eyebrow" data-edit="heroEyebrow">CREATIVE VIDEO PORTFOLIO</p>
+      <h1 data-edit="heroTitle">Creative Video<br>Portfolio</h1>
+      <p data-edit="heroDescription">영상 편집 작업을 한곳에서 보여주는 포트폴리오입니다.</p>
+    </div>
+  </section>
+
+  <section class="section" id="longform">
+    <div class="section-head">
+      <div><p class="eyebrow">LONGFORM</p><h2 data-edit="longformTitle">Longform</h2></div>
+      <p data-edit="longformDescription">영상 아래에 제목과 설명을 입력할 수 있습니다.</p>
+    </div>
+    <div class="media-grid" id="longformGrid"></div>
+  </section>
+
+  <section class="section" id="shorts">
+    <div class="section-head">
+      <div><p class="eyebrow">SHORTS</p><h2 data-edit="shortsTitle">Shorts</h2></div>
+      <p data-edit="shortsDescription">세로형 영상도 한 줄에 4개씩 크게 보여줍니다.</p>
+    </div>
+    <div class="media-grid" id="shortsGrid"></div>
+  </section>
+
+  <section class="section" id="scenes">
+    <div class="section-head">
+      <div><p class="eyebrow">SCENES</p><h2 data-edit="scenesTitle">Scenes</h2></div>
+      <p data-edit="scenesDescription">촬영했던 장면을 계속 추가할 수 있습니다.</p>
+    </div>
+    <div class="image-grid" id="sceneGrid"></div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <div class="section-head">
+      <div><p class="eyebrow">REVIEWS</p><h2 data-edit="reviewsTitle">Reviews</h2></div>
+      <p data-edit="reviewsDescription">후기글을 아래에 계속 추가할 수 있습니다.</p>
+    </div>
+    <div id="reviewList" class="review-list"></div>
+  </section>
+</main>
+
+<footer><span data-edit="footerText">© Creative Video Portfolio</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
